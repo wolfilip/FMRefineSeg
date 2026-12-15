@@ -1,0 +1,11 @@
+# Sen1Floods11, hand-labelled split (Sentinel-2, 13 bands in L1C order; label -1 = no data)
+dataset_name: sen1floods11
+nb_classes: 2
+in_chans: 13
+input_size: 512
+batch_size: 64
+lr: 0.0001
+epochs: 50
+loss: ce_ignore
+miou_average: micro
+ignore_index: -1

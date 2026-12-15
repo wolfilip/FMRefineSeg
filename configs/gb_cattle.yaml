@@ -1,0 +1,10 @@
+# GEO-Bench m-nz-cattle (RGB); 500 px images are resized to 512 for the backbone only
+dataset_name: gb_cattle
+nb_classes: 2
+in_chans: 3
+input_size: 500
+batch_size: 64
+lr: 0.0001
+epochs: 50
+loss: bce_onehot
+miou_average: macro

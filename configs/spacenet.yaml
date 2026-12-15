@@ -1,0 +1,10 @@
+# SpaceNetv1 building footprints (RGB, 0.5 m)
+dataset_name: spacenet
+nb_classes: 2
+in_chans: 3
+input_size: 224
+batch_size: 64
+lr: 0.0001
+epochs: 50
+loss: bce_onehot
+miou_average: macro

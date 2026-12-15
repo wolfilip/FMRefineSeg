@@ -1,0 +1,11 @@
+# PASTIS (Sentinel-2 median composite, 10 bands, 20 classes). The paper loader stores bands
+# blue-first (B2, B3, B4, ...), so the backbone received the first three bands in that order.
+dataset_name: pastis
+nb_classes: 20
+in_chans: 10
+input_size: 128
+batch_size: 64
+lr: 0.0001
+epochs: 50
+loss: bce_onehot
+miou_average: macro
