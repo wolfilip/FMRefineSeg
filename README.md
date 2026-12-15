@@ -3,7 +3,7 @@
 Official code for the IEEE TGRS paper *"Rethinking Semantic Segmentation Strategies for Earth Observation Foundation Models"* by Filip Wolf, Blaž Rolih and Luka Čehovin Zajc.
 
 <div align="center">
-  <image src="assets/splash_image.png" width="600px" />
+  <image src="splash_image.png" width="600px" />
   <p></p>
 </div>
 
