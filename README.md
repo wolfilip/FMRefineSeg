@@ -7,7 +7,7 @@ Official code for the IEEE TGRS paper *"Rethinking Semantic Segmentation Strateg
   <p></p>
 </div>
 
-Authors: [Filip Wolf](https://www.vicos.si/people/#), [Blaž Rolih](https://www.vicos.si/people/blaz_rolih/), [Luka Čehovin Zajc.](https://www.vicos.si/people/luka_cehovin_zajc/)
+Authors: [Filip Wolf](https://www.vicos.si/people/filip_wolf), [Blaž Rolih](https://www.vicos.si/people/blaz_rolih/), [Luka Čehovin Zajc.](https://www.vicos.si/people/luka_cehovin_zajc/)
 
 ## Installation
 
