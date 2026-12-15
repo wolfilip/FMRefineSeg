@@ -2,6 +2,13 @@
 
 Official code for the IEEE TGRS paper *"Rethinking Semantic Segmentation Strategies for Earth Observation Foundation Models"* by Filip Wolf, Blaž Rolih and Luka Čehovin Zajc.
 
+<div align="center">
+  <image src="assets/splash_image.png" width="600px" />
+  <p></p>
+</div>
+
+Authors: [Filip Wolf](https://www.vicos.si/people/#), [Blaž Rolih](https://www.vicos.si/people/blaz_rolih/), [Luka Čehovin Zajc.](https://www.vicos.si/people/luka_cehovin_zajc/)
+
 ## Installation
 
 ```bash
